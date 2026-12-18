@@ -1,0 +1,18 @@
+data/sample_submission.csv
+  h_8df0b98a04424a 1-299985
+data/test.csv
+  h_8df0b98a04424a 1-299985
+data/train.csv
+  h_8df0b98a04424a 1-699961
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "864e2904b629d03bbb40e84b958b8023bfe9ce49",
+  "prompts": {},
+  "humans": {
+    "h_8df0b98a04424a": {
+      "author": "Pere Márquez <pere.marquez@glovoapp.com>"
+    }
+  }
+}
