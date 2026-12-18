@@ -1,0 +1,22 @@
+.gitignore
+  h_8df0b98a04424a 1-10
+.python-version
+  h_8df0b98a04424a 1
+main.py
+  h_8df0b98a04424a 1-6
+pyproject.toml
+  h_8df0b98a04424a 1-10
+uv.lock
+  h_8df0b98a04424a 1-182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0fe81cab0f350e8470ea2d5dc7bac046da152665",
+  "prompts": {},
+  "humans": {
+    "h_8df0b98a04424a": {
+      "author": "Pere Márquez <pere.marquez@glovoapp.com>"
+    }
+  }
+}
