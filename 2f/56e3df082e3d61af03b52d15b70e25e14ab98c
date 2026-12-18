@@ -1,0 +1,18 @@
+notebooks/Discovery.ipynb
+  h_8df0b98a04424a 1-43
+pyproject.toml
+  h_8df0b98a04424a 8-9
+uv.lock
+  h_8df0b98a04424a 13-286,360-368,431-460,466-467,474-475,480-555,568-703,712-747
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2f56e3df082e3d61af03b52d15b70e25e14ab98c",
+  "prompts": {},
+  "humans": {
+    "h_8df0b98a04424a": {
+      "author": "Pere Márquez <pere.marquez@glovoapp.com>"
+    }
+  }
+}
