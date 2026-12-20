@@ -1,0 +1,1 @@
+TRAIN_DATASET_PATH = "data/train.csv"
